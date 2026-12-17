@@ -1371,6 +1371,10 @@ categories:
     url: https://dataverse.harvard.edu
     date: 2026-11-15
     tags: ['dataset']
+  - title: Protocol Explorer
+    url: https://protocol-explorer-alpha.vercel.app
+    date: 2026-12-17
+    tags: ['tools', 'visualization']  
 - slug: datasets
   name: Datasets
   blurb: Open datasets, mostly medical imaging and machine learning.
